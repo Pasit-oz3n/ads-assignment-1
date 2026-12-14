@@ -123,9 +123,9 @@ def big_theta_witness() -> tuple[float, float, int]:
       - c1 > 0, c2 > 0, and n0 >= 0 (n0 is an integer)
       - c2 * n^2 <= t_Theta(n) <= c1 * n^2 for ALL integers n >= n0
     """
-    c1 = 1
-    c2 = 3
-    n0 = 4
+    c1 = 3
+    c2 = 2
+    n0 = 10
     # TODO (Commit 2): Return a valid (c1, c2, n0) for YOUR personalized t_Theta(n)
     return (c1, c2, n0)
 
