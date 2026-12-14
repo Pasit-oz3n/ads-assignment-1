@@ -15,11 +15,9 @@ def sum_divisible_in_range(low: int, high: int, k: int) -> int:
     last = (high // k)*k
     if first > last:
         return 0
-    n = (last - first)//k+1
-    return n * (first + last)//2
-    
+    count = (last - first)//k+1
+    return count * (first + last)//2
     # TODO (Commit 3): Implement in O(1) time without looping over the range
-    
 
 
 def find_balance_point(weights: list[int]) -> int:
@@ -39,6 +37,9 @@ def find_balance_point(weights: list[int]) -> int:
     """
     # TODO (Commit 4): Implement in O(n) time (avoid nested loops or slicing sum)
     pass
+    
+    
+    
 
 
 def has_schedule_conflict(slots: list[tuple[int, int]]) -> bool:
@@ -53,3 +54,4 @@ def has_schedule_conflict(slots: list[tuple[int, int]]) -> bool:
     """
     # TODO (Commit 5): Implement in O(n log n) time without checking all pairs
     pass
+
